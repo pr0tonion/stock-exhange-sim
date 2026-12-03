@@ -1,0 +1,24 @@
+# Versions verified against Maven Central on 2026-12-03.
+[versions]
+kotlin = "2.4.21"        # matches the Kotlin version managed by Spring Boot 4.2.0
+spring-boot = "4.2.0"
+spring-kafka = "4.2.0"   # also managed by the Boot BOM; listed for visibility
+kotest = "6.2.7"
+
+[libraries]
+# Gradle plugins, used as dependencies by build-logic/
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+kotlin-allopen = { module = "org.jetbrains.kotlin:kotlin-allopen", version.ref = "kotlin" }
+spring-boot-gradle-plugin = { module = "org.springframework.boot:spring-boot-gradle-plugin", version.ref = "spring-boot" }
+
+# Kotlin
+kotlin-reflect = { module = "org.jetbrains.kotlin:kotlin-reflect" }
+
+# Spring (versions come from the Spring Boot BOM)
+spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter" }
+spring-boot-starter-test = { module = "org.springframework.boot:spring-boot-starter-test" }
+spring-kafka = { module = "org.springframework.kafka:spring-kafka", version.ref = "spring-kafka" }
+
+# Testing
+kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+kotest-assertions-core = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
